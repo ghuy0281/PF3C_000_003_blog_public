@@ -1,0 +1,64 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/20261127_oops/index.html",
+      "/posts/20260417_kloostermoord/index.html",
+      "/posts/20250703_whale/index.html",
+      "/posts/20250223_meldebroek-p/index.html",
+      "/posts/20250119_flamac-20/index.html",
+      "/posts/20241023_initials_III/index.html",
+      "/posts/20241023_initials_II/index.html",
+      "/posts/20240918_dorpspastoor-p/index.html",
+      "/posts/20240823_initials_I/index.html",
+      "/posts/20240815_welcome/index.html"
+    ]
+  },
+  {
+    "listing": "/stories.html",
+    "items": [
+      "/stories/20240918_dorpspastoor-s/index.html",
+      "/stories/20241219_rome/index.html"
+    ]
+  },
+  {
+    "listing": "/publications.html",
+    "items": [
+      "/publications/20241204_lijst/index.html",
+      "/publications/20250708_gastroprobe/index.html",
+      "/publications/20250706_kinetics/index.html"
+    ]
+  },
+  {
+    "listing": "/business.html",
+    "items": [
+      "/business/20250703_whale/index.html",
+      "/business/20250119_flamac-20/index.html"
+    ]
+  },
+  {
+    "listing": "/stem.html",
+    "items": [
+      "/stem/20241219_rome/index.html",
+      "/stem/20241023_initials_III/index.html",
+      "/stem/20241023_initials_II/index.html",
+      "/stem/20240823_initials_I/index.html"
+    ]
+  },
+  {
+    "listing": "/heemkunde.html",
+    "items": [
+      "/heemkunde/20260417_kloostermoord/index.html",
+      "/heemkunde/20250223_meldebroek-p/index.html",
+      "/heemkunde/20240918_dorpspastoor-p/index.html",
+      "/heemkunde/20240918_dorpspastoor-s/index.html"
+    ]
+  },
+  {
+    "listing": "/garden.html",
+    "items": [
+      "/garden/20241219_rome/index.html",
+      "/garden/20240918_dorpspastoor-s/index.html"
+    ]
+  }
+]
